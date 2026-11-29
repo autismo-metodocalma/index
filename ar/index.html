@@ -400,14 +400,14 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
       <div class="offer-copy">
         <h2>Este puede ser el día en el que dejes de sentirte perdida... y empieces a acompañar a tu hijo con más <em>CALMA</em> y seguridad.</h2>
         <p class="offer-sub"><strong>No es magia. Es una guía clara que te acompaña paso a paso en este momento tan importante.</strong></p>
-        <div class="benefit-strip benefit-strip-calma"><span>⭐ COMPRENDER</span><span>⭐ ACEPTAR</span><span>⭐ LOGRAR CLARIDAD</span><span>⭐ MANTENER LA CALMA</span><span>⭐ AVANZAR CON AMOR</span></div>
+        <ul class="offer-includes"><li>✓ Guía principal (eBook)</li><li>✓ Cuaderno emocional</li><li>✓ Guía rápida de calma</li><li>✓ Carta al corazón de mamá</li><li class="gift">🎁 Audios de calma</li><li class="gift">🎁 Checklist diario</li><li class="gift">🎁 Frases de contención</li></ul>
       </div>
       <div class="offer-product"><img src="assets/images/kit-completo.webp" width="850" height="549" loading="lazy" decoding="async" alt="Kit completo Método CALMA"></div>
       <div class="price-box">
-        <p class="launch-price-label"> ✦ PAGO ÚNICO </p> <div class="today-price"> <strong>$19.900 ARS</strong> </div>
+        <p class="launch-price-label"> ✦ TODO ESTO, PAGO ÚNICO </p> <div class="today-price"> <strong>$19.900 ARS</strong> </div>
         <a class="btn btn-xl" href="https://metodo-calma-argentina.impultienda.ar/checkout/metodo-calma-embudo-principal" data-checkout>QUIERO EMPEZAR A SENTIRME MEJOR <span>→</span></a>
         <small>Pago 100 % seguro con tarjeta de crédito, débito o Mercado Pago · Acceso inmediato</small>
-        <img class="payment" src="assets/images/pago-seguro.webp" width="397" height="109" loading="lazy" decoding="async" alt="Pago seguro">
+        <div class="payment-chips"><span>🔒 Pago seguro</span><span>Mercado Pago</span><span>Visa</span><span>Mastercard</span></div>
       </div>
     </div>
   </div>
@@ -579,6 +579,15 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
 @media (max-width:768px){#panel-01-portada .hero-kit-mobile{display:block !important;order:3 !important;width:100%;max-width:340px;margin:0 auto 24px;text-align:center}#panel-01-portada .hero-kit-mobile img{display:block;width:100%;height:auto;border-radius:14px}#panel-01-portada .hero-kit-mobile p{font-size:.9rem;line-height:1.45;color:#51493d;margin:10px 0 0}#panel-05-para-quien,#panel-07-antes-despues{display:none !important}}
 /* FIX imagenes del kit superpuestas en celular */
 @media (max-width:700px){#panel-10-contenido .product-visual{height:auto !important;align-items:center !important;margin-bottom:14px !important}#panel-10-contenido .product-visual img,#panel-10-contenido .product-card:nth-child(1) .product-visual img,#panel-10-contenido .product-card:nth-child(2) .product-visual img{transform:none !important;height:auto !important;width:100% !important;max-width:340px !important}#panel-10-contenido .product-card:nth-child(1) .product-visual img,#panel-10-contenido .product-card:nth-child(2) .product-visual img{height:340px !important;object-fit:cover !important;object-position:center !important}#panel-10-contenido .product-card:nth-child(3) .product-visual img,#panel-10-contenido .product-card:nth-child(4) .product-visual img{max-width:280px !important}}
+
+/* MEJORA oferta: lista concreta */
+.offer-includes{list-style:none;padding:0;margin:22px 0 6px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.offer-includes li{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:10px 14px;font-weight:600;font-size:.95rem;line-height:1.3;color:#fff;text-align:left}
+.offer-includes li.gift{background:rgba(255,255,255,.16)}
+@media (max-width:768px){.offer-includes{grid-template-columns:1fr}}
+/* Medios de pago AR (sin PayPal) */
+.payment-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.payment-chips span{border:1px solid rgba(0,0,0,.14);background:#fff;color:#3a342b;border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:700}
 </style>
 
 <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
