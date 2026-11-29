@@ -150,6 +150,10 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
           QUIERO EMPEZAR HOY <span>→</span>
         </a>
         <p class="hero-price-note">Pago único de <strong>US$14</strong> · Acceso inmediato · Garantía de 7 días</p>
+        <div class="hero-kit-mobile">
+          <img src="assets/images/kit-completo.webp" width="850" height="549" loading="eager" decoding="async" alt="Kit completo Método CALMA">
+          <p>Guía digital + cuaderno + audios de calma · Acceso inmediato por mail · Se lee desde el celular</p>
+        </div>
       </div>
         
       <div class="hero-video-column">
@@ -348,6 +352,20 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
 
 </section>
 
+<section id="panel-14-autora" class="panel about-panel" data-panel="14" aria-label="Quién está detrás de esta guía">
+  <div class="shell about-layout">
+    <figure class="about-portrait"><img src="assets/images/gabriela.webp" width="299" height="558" loading="lazy" decoding="async" alt="Gabriela, creadora del Método CALMA"></figure>
+    <div class="about-copy">
+      <h2>¿Quién está detrás de esta guía?</h2>
+      <p>Hola, soy Gabriela.</p>
+      <p>Creé el Método CALMA con un propósito muy claro: ofrecer un espacio de acompañamiento emocional para quienes atraviesan el impacto que puede generar recibir un diagnóstico de autismo en un hijo.</p>
+      <p>Después de una noticia así pueden aparecer muchas emociones, preguntas e incertidumbre. Por eso reuní en este material recursos sencillos y prácticos pensados para ayudarte a ordenar lo que sentís, recuperar momentos de calma y atravesar este proceso paso a paso.</p>
+      <p>Método CALMA no busca darte respuestas clínicas ni decirte cómo debe ser tu camino. Busca acompañarte emocionalmente mientras encontrás tu propia manera de transitarlo.</p>
+      <p>💜 No tenés que resolver todo hoy. Podés empezar por volver a encontrar un poco de calma.</p>
+    </div>
+  </div>
+</section>
+
 <section id="panel-10-contenido" class="panel products-panel" data-panel="10" aria-label="Contenido del kit">
   <div class="shell section-shell">
     <div class="center-head">
@@ -407,19 +425,7 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
   </div>
 </section>
 
-<section id="panel-14-autora" class="panel about-panel" data-panel="14" aria-label="Quién está detrás de esta guía">
-  <div class="shell about-layout">
-    <figure class="about-portrait"><img src="assets/images/gabriela.webp" width="299" height="558" loading="lazy" decoding="async" alt="Gabriela, creadora del Método CALMA"></figure>
-    <div class="about-copy">
-      <h2>¿Quién está detrás de esta guía?</h2>
-      <p>Hola, soy Gabriela.</p>
-      <p>Creé el Método CALMA con un propósito muy claro: ofrecer un espacio de acompañamiento emocional para quienes atraviesan el impacto que puede generar recibir un diagnóstico de autismo en un hijo.</p>
-      <p>Después de una noticia así pueden aparecer muchas emociones, preguntas e incertidumbre. Por eso reuní en este material recursos sencillos y prácticos pensados para ayudarte a ordenar lo que sentís, recuperar momentos de calma y atravesar este proceso paso a paso.</p>
-      <p>Método CALMA no busca darte respuestas clínicas ni decirte cómo debe ser tu camino. Busca acompañarte emocionalmente mientras encontrás tu propia manera de transitarlo.</p>
-      <p>💜 No tenés que resolver todo hoy. Podés empezar por volver a encontrar un poco de calma.</p>
-    </div>
-  </div>
-</section>
+
 
 
 <section id="panel-15-cierre" class="panel final-panel" data-panel="15" aria-label="Cierre y compra">
@@ -447,6 +453,7 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
     </div>
     <a class="btn btn-xl btn-light" href="https://pay.hotmart.com/S105475830S?off=wt5j5h1j&amp;checkoutMode=10" data-checkout>QUIERO EMPEZAR HOY <span>→</span></a>
     <p class="final-trust-line">✓ Acceso inmediato · ✓ Funciona desde el celular · ✓ No necesitás experiencia</p>
+    <p class="final-trust-line final-guarantee-line">🛡️ Si en 7 días sentís que no es para vos, te devolvemos el 100 %. Sin preguntas.</p>
     <p class="final-peace"><em>Tu tranquilidad también importa.</em> 💛</p>
   </div>
 </section>
@@ -565,6 +572,13 @@ src="https://www.facebook.com/tr?id=1498173521900198&ev=PageView&noscript=1" alt
 
 /* MEJORA 1: boton y precio arriba del video en celular */
 @media (max-width:768px){#panel-01-portada .hero-main-cta{order:3 !important;margin-top:2px !important}#panel-01-portada .hero-price-note{order:3 !important;margin:10px auto 22px !important;text-align:center !important}#panel-01-portada .hero-video-column{order:4 !important}#panel-01-portada .hero-features{order:5 !important;margin-top:18px !important}}
+
+/* MEJORAS 1-4 */
+.hero-kit-mobile{display:none}
+.final-guarantee-line{margin-top:6px;font-weight:600}
+@media (max-width:768px){#panel-01-portada .hero-kit-mobile{display:block !important;order:3 !important;width:100%;max-width:340px;margin:0 auto 24px;text-align:center}#panel-01-portada .hero-kit-mobile img{display:block;width:100%;height:auto;border-radius:14px}#panel-01-portada .hero-kit-mobile p{font-size:.9rem;line-height:1.45;color:#51493d;margin:10px 0 0}#panel-05-para-quien,#panel-07-antes-despues{display:none !important}}
+/* FIX imagenes del kit superpuestas en celular */
+@media (max-width:700px){#panel-10-contenido .product-visual{height:auto !important;align-items:center !important;margin-bottom:14px !important}#panel-10-contenido .product-visual img,#panel-10-contenido .product-card:nth-child(1) .product-visual img,#panel-10-contenido .product-card:nth-child(2) .product-visual img{transform:none !important;height:auto !important;width:100% !important;max-width:340px !important}#panel-10-contenido .product-card:nth-child(1) .product-visual img,#panel-10-contenido .product-card:nth-child(2) .product-visual img{height:340px !important;object-fit:cover !important;object-position:center !important}#panel-10-contenido .product-card:nth-child(3) .product-visual img,#panel-10-contenido .product-card:nth-child(4) .product-visual img{max-width:280px !important}}
 </style>
 
 <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
