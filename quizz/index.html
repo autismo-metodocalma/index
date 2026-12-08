@@ -368,7 +368,32 @@
             font-size: 16px;
         }
     }
+
+    .offer-box{max-width:680px;margin:28px auto 0;padding:26px 22px;background:#fff;border:1px solid #eadcec;border-radius:22px;box-shadow:0 10px 30px rgba(120,90,130,.10);text-align:center}
+    .offer-label{display:inline-block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#9471a0;background:#f6eef7;padding:6px 12px;border-radius:999px;margin-bottom:12px}
+    .offer-title{font-size:21px;line-height:1.35;color:#3d3540;margin-bottom:10px}
+    .offer-desc{color:#665966;line-height:1.65;margin-bottom:14px}
+    .offer-list{list-style:none;text-align:left;display:inline-block;margin:0 auto 16px;color:#554857;line-height:1.9}
+    .offer-price{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-bottom:4px}
+    .price-amount{font-size:30px;font-weight:700;color:#3d3540}
+    .price-note{font-size:14px;color:#988b96}
+    .offer-box .result-button{display:flex;width:100%;margin-top:12px;padding:17px 20px;font-size:17px;color:#fff;background:linear-gradient(135deg,#a77fb3,#8f6a9c);border:none;box-shadow:0 8px 20px rgba(143,106,156,.30)}
+    .offer-box .result-button:hover{background:linear-gradient(135deg,#9a72a7,#835e90)}
+    .offer-trust{font-size:14px;color:#7c6f7d;margin-top:12px}
+    .offer-disclaimer{font-size:12.5px;color:#a0939f;margin-top:8px;line-height:1.5}
+
+    .offer-box .offer-desc{font-size:16px !important;margin-bottom:14px !important}
+    .offer-box .offer-trust{font-size:14px !important;margin-top:12px !important}
+    .offer-box .offer-disclaimer{font-size:12.5px !important;margin-top:6px !important;line-height:1.5 !important}
+    .offer-list li{line-height:1.5;margin-bottom:8px}
 </style>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2185804349025250');
+fbq('track','PageView');
+</script>
 </head>
 
 <body>
@@ -393,7 +418,7 @@
         </p>
 
         <div class="small-info">
-            8 preguntas · Resultado personalizado
+            8 preguntas · 2 minutos · Gratis
         </div>
 
     </section>
@@ -459,13 +484,20 @@
 
                 </div>
 
-                <a
-                    href="https://metodo-calma-audios.impultienda.ar/checkout/metodo-calma-audio-primera-noche"
-                    class="result-button"
-                >
-                    🎧
-                    QUIERO REGALARME ESTE MOMENTO DE CALMA
-                </a>
+                <div class="offer-box">
+                    <div class="offer-label">🎧 Tu próximo paso</div>
+                    <h3 class="offer-title">Audio «Tu primera noche después del diagnóstico»</h3>
+                    <p class="offer-desc">Un audio de unos 7 minutos, con voz suave y pausas para respirar, pensado para esa noche en la que la cabeza no para. Lo escuchás desde el celular, con auriculares, todas las veces que lo necesites.</p>
+                    <ul class="offer-list">
+                        <li>✓ Respiración guiada y palabras de contención</li>
+                        <li>✓ Para escuchar a la noche o en cualquier momento difícil</li>
+                        <li>✓ Te llega al mail apenas pagás</li>
+                    </ul>
+                    <div class="offer-price"><span class="price-amount">$3.999</span><span class="price-note">pago único</span></div>
+                    <a href="https://metodo-calma-audios.impultienda.ar/checkout/metodo-calma-audio-primera-noche" class="result-button" onclick="try{fbq('track','InitiateCheckout',{value:3999,currency:'ARS'})}catch(e){}">🎧 Quiero mi audio por $3.999</a>
+                    <p class="offer-trust">🔒 Pago seguro con Mercado Pago o tarjeta</p>
+                    <p class="offer-disclaimer">Es un acompañamiento emocional. No reemplaza la atención de un profesional de la salud.</p>
+                </div>
 
             </div>
 
@@ -772,6 +804,8 @@ function showResult() {
     document.getElementById("intro").style.display = "none";
 
     document.getElementById("result").style.display = "block";
+
+    try{fbq('track','Lead',{content_name:result.title})}catch(e){}
 
     window.scrollTo({
         top: 0,
